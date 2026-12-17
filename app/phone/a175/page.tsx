@@ -104,6 +104,9 @@ export default async function A175Page() {
     "/images/a175-detail-01.png",
     "/images/a175-detail-02.png",
     "/images/a175-detail-03.png",
+    "/images/a175-business-01.jpg",
+    "/images/a175-business-02.jpg",
+    "/images/a175-business-03.jpg",
     "/images/a175-detail-04.jpg",
   ];
 
