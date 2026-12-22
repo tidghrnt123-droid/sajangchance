@@ -1,0 +1,17 @@
+export const charmPhone = {
+  product_code: "skt-zem-charmander",
+  product_type: "PHONE",
+  category: "PHONE",
+  name: "SKT 2027 최신 키즈폰 A185 ZEM 파이리 에디션",
+  short_description: "갤럭시 A18 LTE 기반의 SKT ZEM 포켓몬 파이리 에디션. SKT 신규가입 조건으로 안내합니다.",
+  price: 100,
+  thumbnail_url: "/images/skt-zem-charmander/sum1.png",
+  secondary_image: "/images/skt-zem-charmander/sum2.png",
+  detail_path: "/phone/skt-zem-charmander",
+  badge: "SKT 키즈폰",
+  naver_review_count: 0,
+  naver_review_url: null,
+  is_visible: true,
+  is_featured: false,
+  sort_order: 997,
+} as const;

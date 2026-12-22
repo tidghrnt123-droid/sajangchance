@@ -4,6 +4,7 @@ import {
 } from "next/server";
 
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
+import { charmPhone } from "@/lib/charm-phone";
 import { createInicisOrderId } from "@/lib/inicis/hash";
 import { createInicisPayment } from "@/lib/inicis/payment";
 
@@ -30,6 +31,7 @@ const localProducts: Record<
   string,
   DbProduct
 > = {
+  [charmPhone.product_code]: charmPhone,
   /*
    * 우들 워치 키즈폰
    */

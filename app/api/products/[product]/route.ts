@@ -4,6 +4,7 @@ import {
 } from "next/server";
 
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
+import { charmPhone } from "@/lib/charm-phone";
 
 export const runtime = "nodejs";
 
@@ -17,6 +18,7 @@ type RouteProps = {
   VS Code에서 직접 관리하는 상품
 */
 const localProducts = {
+  [charmPhone.product_code]: charmPhone,
   /*
     우들 워치 키즈폰
   */

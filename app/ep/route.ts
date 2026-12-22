@@ -1,3 +1,5 @@
+import { charmPhone } from "@/lib/charm-phone";
+
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
@@ -15,6 +17,15 @@ type EpProduct = {
 };
 
 const products: EpProduct[] = [
+  {
+    id: charmPhone.product_code,
+    title: charmPhone.name,
+    price: charmPhone.price,
+    link: SITE_URL + charmPhone.detail_path + "?utm_source=naver&utm_medium=shopping&utm_campaign=skt_zem_charmander",
+    imageLink: SITE_URL + charmPhone.thumbnail_url,
+    categoryName1: "휴대폰",
+    shipping: 0,
+  },
   {
     id: "front2",
 

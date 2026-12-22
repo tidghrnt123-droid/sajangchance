@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { charmPhone } from "@/lib/charm-phone";
 import Image from "next/image";
 import { Check, Phone } from "lucide-react";
 
@@ -76,6 +77,7 @@ export default async function PhonePage() {
     VS Code에서 직접 관리하는 상품
   */
   const localPhones: PhoneProduct[] = [
+    charmPhone,
     {
       product_code:
         "kids-watch-phone",

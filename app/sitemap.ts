@@ -4,6 +4,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.sajangchance.com";
 
   return [
+    {
+      url: `${baseUrl}/phone/skt-zem-charmander`,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
     // 메인
     {
       url: `${baseUrl}/`,
