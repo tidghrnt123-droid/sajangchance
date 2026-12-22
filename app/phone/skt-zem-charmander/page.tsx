@@ -8,7 +8,7 @@ import { charmPhone as item } from "@/lib/charm-phone";
 import ProductGallery from "./ProductGallery";
 import zero from "@/public/images/skt-zem-charmander/detail-01.png";
 import kakao from "@/public/images/skt-zem-charmander/detail-02.png";
-import info from "@/public/images/skt-zem-charmander/detail-03-hd.png";
+import info from "@/public/images/skt-zem-charmander/detail-03-goods.png";
 
 const canonical = "https://sajangchance.com" + item.detail_path;
 const contact = "https://pf.kakao.com/_xcxhFen/chat";
