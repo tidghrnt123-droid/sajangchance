@@ -1,0 +1,16 @@
+export const ktSanrio = {
+  product_code: "kt-sanrio-a18",
+  product_type: "PHONE",
+  category: "PHONE",
+  name: "KT 2027 키즈폰 산리오 패키지 갤럭시 A18",
+  short_description: "갤럭시 A18 LTE 기반의 KT 산리오캐릭터즈 키즈폰. 산리오 테마와 전용 액세서리 패키지, KT 안심박스를 안내합니다.",
+  price: 100,
+  thumbnail_url: "/images/kt-sanrio-a18/main.png",
+  detail_path: "/phone/kt-sanrio-a18",
+  badge: "KT 키즈폰",
+  naver_review_count: 0,
+  naver_review_url: null,
+  is_visible: true,
+  is_featured: false,
+  sort_order: 996,
+} as const;

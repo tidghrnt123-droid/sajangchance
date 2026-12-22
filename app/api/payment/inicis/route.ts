@@ -5,6 +5,7 @@ import {
 
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
 import { charmPhone } from "@/lib/charm-phone";
+import { ktSanrio } from "@/lib/kt-sanrio";
 import { createInicisOrderId } from "@/lib/inicis/hash";
 import { createInicisPayment } from "@/lib/inicis/payment";
 
@@ -31,6 +32,7 @@ const localProducts: Record<
   string,
   DbProduct
 > = {
+  [ktSanrio.product_code]: ktSanrio,
   [charmPhone.product_code]: charmPhone,
   /*
    * 우들 워치 키즈폰

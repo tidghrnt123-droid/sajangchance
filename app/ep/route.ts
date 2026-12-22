@@ -1,4 +1,5 @@
 import { charmPhone } from "@/lib/charm-phone";
+import { ktSanrio } from "@/lib/kt-sanrio";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -17,6 +18,15 @@ type EpProduct = {
 };
 
 const products: EpProduct[] = [
+  {
+    id: ktSanrio.product_code,
+    title: ktSanrio.name,
+    price: ktSanrio.price,
+    link: SITE_URL + ktSanrio.detail_path + "?utm_source=naver&utm_medium=shopping&utm_campaign=kt_sanrio_a18",
+    imageLink: SITE_URL + ktSanrio.thumbnail_url,
+    categoryName1: "휴대폰",
+    shipping: 0,
+  },
   {
     id: charmPhone.product_code,
     title: charmPhone.name,

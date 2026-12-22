@@ -8,7 +8,7 @@ import { charmPhone as item } from "@/lib/charm-phone";
 import ProductGallery from "./ProductGallery";
 import zero from "@/public/images/skt-zem-charmander/detail-01.png";
 import kakao from "@/public/images/skt-zem-charmander/detail-02.png";
-import info from "@/public/images/skt-zem-charmander/detail-03-goods.png";
+import info from "@/public/images/skt-zem-charmander/detail-03-final.png";
 
 const canonical = "https://sajangchance.com" + item.detail_path;
 const contact = "https://pf.kakao.com/_xcxhFen/chat";
@@ -45,7 +45,6 @@ export default function CharmanderPhonePage() {
             <p className="mt-4 leading-7 text-gray-600">{item.short_description}</p>
             <dl className="mt-6 space-y-3 rounded-2xl bg-gray-50 p-5 text-gray-900">
               <div className="flex justify-between gap-3"><dt>단말기 할부원금</dt><dd className="font-bold">0원</dd></div>
-              <div className="flex justify-between gap-3"><dt>자사몰 결제금액</dt><dd className="font-bold">{price}</dd></div>
               <div className="flex justify-between gap-3"><dt>월 통신요금</dt><dd className="font-bold">별도 · 선택 요금제에 따라 다름</dd></div>
             </dl>
             <p className="mt-4 text-sm leading-6 text-gray-600">할부원금 0원은 SKT 신규가입 기준입니다. 이미지의 월 납부액은 선택약정 25% 적용 기준이며, 가입 조건과 요금제는 개통 전 확인해 주세요.</p>

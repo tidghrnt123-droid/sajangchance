@@ -5,6 +5,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${baseUrl}/phone/kt-sanrio-a18`,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/phone/skt-zem-charmander`,
       changeFrequency: "weekly",
       priority: 0.8,
