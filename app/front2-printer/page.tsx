@@ -6,17 +6,22 @@ import type { Metadata } from "next";
 import ContactBanner from "@/components/ContactBanner";
 import ReviewSummary from "@/components/ReviewSummary";
 import ReviewSection from "@/components/ReviewSection";
+import { productShareMetadata } from "@/lib/product-share-metadata";
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
+const title = "토스 프론트2 + 영수증 프린터 | 사장님찬스";
+const description =
+  "카페, 병원, 미용실 등 영수증 출력이 필요한 매장을 위한 프론트2와 영수증 프린터 세트 상품입니다.";
+
 export const metadata: Metadata = {
-  title: "토스 프론트2 + 영수증 프린터 | 사장님찬스",
-  description:
-    "카페, 병원, 미용실 등 영수증 출력이 필요한 매장을 위한 프론트2와 영수증 프린터 세트 상품입니다.",
+  title,
+  description,
   alternates: {
     canonical: "https://sajangchance.com/front2-printer",
   },
+  ...productShareMetadata(title, description, "/front2-printer"),
 };
 
 type ProductRow = {

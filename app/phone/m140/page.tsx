@@ -7,17 +7,22 @@ import ReviewSummary from "@/components/ReviewSummary";
 import ReviewSection from "@/components/ReviewSection";
 import MetaViewContent from "@/components/MetaViewContent";
 import MetaCheckoutButton from "@/components/MetaCheckoutButton";
+import { productShareMetadata } from "@/lib/product-share-metadata";
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
+const title = "AT-M140 스타일 폴더폰2 | 사장님찬스";
+const description =
+  "큰 버튼과 편리한 사용성, 외부 디스플레이를 갖춘 AT-M140 스타일 폴더폰2를 확인하세요.";
+
 export const metadata: Metadata = {
-  title: "AT-M140 스타일 폴더폰2 | 사장님찬스",
-  description:
-    "큰 버튼과 편리한 사용성, 외부 디스플레이를 갖춘 AT-M140 스타일 폴더폰2를 확인하세요.",
+  title,
+  description,
   alternates: {
     canonical: "https://sajangchance.com/phone/m140",
   },
+  ...productShareMetadata(title, description, "/phone/m140"),
 };
 
 type ProductRow = {

@@ -7,17 +7,22 @@ import ReviewSummary from "@/components/ReviewSummary";
 import ReviewSection from "@/components/ReviewSection";
 import MetaViewContent from "@/components/MetaViewContent";
 import MetaCheckoutButton from "@/components/MetaCheckoutButton";
+import { productShareMetadata } from "@/lib/product-share-metadata";
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
+const title = "갤럭시 A175 | 사장님찬스";
+const description =
+  "법인폰·키즈폰·효도폰 등 다양한 용도로 활용하기 좋은 실용적인 갤럭시 A175 스마트폰을 확인하세요.";
+
 export const metadata: Metadata = {
-  title: "갤럭시 A175 | 사장님찬스",
-  description:
-    "법인폰·키즈폰·효도폰 등 다양한 용도로 활용하기 좋은 실용적인 갤럭시 A175 스마트폰을 확인하세요.",
+  title,
+  description,
   alternates: {
     canonical: "https://sajangchance.com/phone/a175",
   },
+  ...productShareMetadata(title, description, "/phone/a175"),
 };
 
 type ProductRow = {

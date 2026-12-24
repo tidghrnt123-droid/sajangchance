@@ -6,17 +6,22 @@ import type { Metadata } from "next";
 import ContactBanner from "@/components/ContactBanner";
 import ReviewSummary from "@/components/ReviewSummary";
 import ReviewSection from "@/components/ReviewSection";
+import { productShareMetadata } from "@/lib/product-share-metadata";
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
+const title = "무선 카드단말기 | 사장님찬스";
+const description =
+  "KT LTE 기반 무선 카드단말기입니다. 배달, 행사장, 푸드트럭 등 이동형 결제가 필요한 업종에 적합합니다.";
+
 export const metadata: Metadata = {
-  title: "무선 카드단말기 | 사장님찬스",
-  description:
-    "KT LTE 기반 무선 카드단말기입니다. 배달, 행사장, 푸드트럭 등 이동형 결제가 필요한 업종에 적합합니다.",
+  title,
+  description,
   alternates: {
     canonical: "https://sajangchance.com/wireless",
   },
+  ...productShareMetadata(title, description, "/wireless"),
 };
 
 type ProductRow = {

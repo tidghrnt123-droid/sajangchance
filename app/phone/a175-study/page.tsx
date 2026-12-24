@@ -8,17 +8,22 @@ import ReviewSummary from "@/components/ReviewSummary";
 import MetaViewContent from "@/components/MetaViewContent";
 import MetaCheckoutButton from "@/components/MetaCheckoutButton";
 import MetaLeadLink from "@/components/MetaLeadLink";
+import { productShareMetadata } from "@/lib/product-share-metadata";
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
+const title = "갤럭시 A175 공부폰 | 사장님찬스";
+const description =
+  "갤럭시 A175 기반 공부폰. 학습에 필요한 기능을 중심으로 안전하고 편리하게 사용할 수 있는 학생용 스마트폰입니다.";
+
 export const metadata: Metadata = {
-  title: "갤럭시 A175 공부폰 | 사장님찬스",
-  description:
-    "갤럭시 A175 기반 공부폰. 학습에 필요한 기능을 중심으로 안전하고 편리하게 사용할 수 있는 학생용 스마트폰입니다.",
+  title,
+  description,
   alternates: {
     canonical: "https://sajangchance.com/phone/a175-study",
   },
+  ...productShareMetadata(title, description, "/phone/a175-study"),
 };
 
 type A175StudyPageProps = {

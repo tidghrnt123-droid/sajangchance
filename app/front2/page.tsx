@@ -8,17 +8,22 @@ import ContactBanner from "@/components/ContactBanner";
 import ReviewSummary from "@/components/ReviewSummary";
 import ReviewSection from "@/components/ReviewSection";
 
+import { productShareMetadata } from "@/lib/product-share-metadata";
 import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
+const title = "토스 프론트2 카드단말기 | 사장님찬스";
+const description =
+  "토스 프론트2 카드단말기 가격, 특징, POS 연동 및 월 사용료 정보를 확인하세요.";
+
 export const metadata: Metadata = {
-  title: "토스 프론트2 카드단말기 | 사장님찬스",
-  description:
-    "토스 프론트2 카드단말기 가격, 특징, POS 연동 및 월 사용료 정보를 확인하세요.",
+  title,
+  description,
   alternates: {
     canonical: "https://sajangchance.com/front2",
   },
+  ...productShareMetadata(title, description, "/front2"),
 };
 
 type Front2PageProps = {
