@@ -22,6 +22,10 @@ export function smartStoreProduct(code: string): string | undefined {
 }
 
 export function smartStoreDestination(code: string): string {
+  if (code === "front2-printer" || code === "front2-terminal2") {
+    return STORE + "/products/" + PRODUCT_IDS.front2;
+  }
+
   return smartStoreProduct(code) ?? (code === "ikko" ? PHONE_CATEGORY : SMARTSTORE_HOME);
 }
 
