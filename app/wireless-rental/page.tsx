@@ -24,8 +24,8 @@ const faq = [
   ["대여 기간과 요금은 어떻게 되나요?", "최소 3일부터 대여할 수 있습니다. LC-D300 한 대의 대여료는 하루 10,000원(부가세 포함), 3일 30,000원입니다. 보증금 30,000원과 네이버 주문 기준 배송비 3,500원은 대여료와 별도입니다. 반납 조건과 추가 비용은 주문 전에 확인해 주세요."],
   ["카드가맹 신청도 무료인가요?", "네. 사장님찬스의 카드가맹 신청 안내에는 별도 신청비가 없습니다. 신규 가맹 심사는 서류 접수 후 개인사업자 보통 2~3일, 법인사업자 보통 3~5일이며, 서류 보완과 카드사 심사 상황에 따라 달라질 수 있습니다."],
   ["금요일 오전 행사라면 언제 주문하나요?", "금~일 대여는 보통 목요일에 출고합니다. 금요일 오전부터 사용한다면 목~일로 신청하세요. 수요일에 출고해 목요일 수령을 목표로 하며, 실제 도착은 택배 상황에 따라 달라집니다. 재고에 여유가 있으면 조기 출고가 가능합니다."],
-  ["금~일 대여 후 반납은 언제 하나요?", "금~일 사용 기준 월요일에 반납합니다. 리뷰 이벤트 참여 시 월요일 택배 자동 회수를 접수합니다. 월요일은 반납 접수 기준으로, 사무실 도착일과는 다릅니다."],
-  ["VAN 카드 결제대금은 어디서 정산되나요?", "VAN 방식은 카드가맹 완료 후 각 카드사가 등록된 가맹점 계좌에 직접 입금합니다. 사장님찬스는 VAN 카드매출을 수령하거나 재정산하지 않습니다. 이용 방식과 조건은 신청 전에 확인해 주세요."],
+  ["반납은 언제 하나요?", "금·토·일 사용 후 다음 날인 월요일에 반납해 주시면 됩니다. 리뷰 이벤트에 참여하시면 월요일에 택배로 자동 회수됩니다."],
+  ["VAN(일반정산)과 PG(익일정산) 중 선택할 수 있나요?", "네, 선택하실 수 있습니다.\n\nVAN(일반정산): 각 카드사가 가맹점 등록 계좌에 직접 입금하며, 보통 3~5일 정도 걸립니다. 수수료는 약 0.3~1.5%가 안내 기준이며, 실제 적용률은 매출 규모·카드 종류·가맹 조건에 따라 달라질 수 있습니다.\n\nPG(익일정산): 주말·공휴일을 제외한 다음 영업일에 입금됩니다. 이 대여 상품의 PG 수수료는 3% 고정(부가세 별도)입니다. 정산 마감 시각과 적용 조건은 신청 시 안내해 드립니다."],
 ] as const;
 
 const details = [
@@ -98,7 +98,7 @@ export default function WirelessRentalPage() {
         <div className="rounded-3xl bg-white p-6 shadow-sm md:p-10">
           <h2 id="rental-faq" className="text-2xl font-black md:text-3xl">무선단말기 대여 전 확인하세요</h2>
           <div className="mt-5 divide-y divide-slate-200">
-            {faq.map(([question, answer]) => <article className="py-4" key={question}><h3 className="font-bold">{question}</h3><p className="mt-1 leading-7 text-slate-700">{answer}</p></article>)}
+            {faq.map(([question, answer]) => <article className="py-4" key={question}><h3 className="font-bold">{question}</h3><p className="mt-1 whitespace-pre-line leading-7 text-slate-700">{answer}</p></article>)}
           </div>
         </div>
       </section>
