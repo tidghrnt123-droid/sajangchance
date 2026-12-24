@@ -70,6 +70,22 @@ export default async function CardTerminalPage() {
     );
   }
 
+  const rental: ProductRow = {
+    product_code: "wireless-rental",
+    product_type: "TERMINAL",
+    category: "CARD_TERMINAL",
+    name: "LC-D300 무선 카드단말기 대여",
+    short_description: "플리마켓·팝업·박람회 단기 대여 · 최소 3일 · 카드가맹 신청 무료",
+    price: 10000,
+    thumbnail_url: "/images/wireless-rental/main.png",
+    detail_path: "/wireless-rental",
+    badge: "단기 대여",
+    naver_review_count: 0,
+    naver_review_url: "https://smartstore.naver.com/ho__/products/13737030827",
+    is_visible: true,
+    sort_order: 0,
+  };
+
   const products =
     (data ?? []) as ProductRow[];
 
@@ -167,13 +183,6 @@ export default async function CardTerminalPage() {
           </p>
         </div>
 
-        <a href="/wireless-rental" className="mb-6 flex flex-col gap-2 rounded-3xl border border-blue-200 bg-blue-50 p-5 text-slate-950 transition hover:border-blue-600 sm:flex-row sm:items-center sm:justify-between sm:p-7">
-          <span>
-            <strong className="block text-lg">LC-D300 무선 카드단말기 대여</strong>
-            <span className="mt-1 block text-sm text-slate-700">플리마켓·팝업·박람회 단기 대여 · 1대 하루 10,000원 · 카드가맹 신청 무료</span>
-          </span>
-          <span className="font-bold text-blue-700">대여 안내 보기 →</span>
-        </a>
 
         {error && (
           <div className="mb-6 rounded-2xl border border-red-200 bg-red-50 p-5 text-sm font-semibold text-red-700">
@@ -188,7 +197,7 @@ export default async function CardTerminalPage() {
         )}
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {products.map((product, index) => {
+          {[rental, ...products.filter((product) => product.product_code !== rental.product_code)].map((product, index) => {
             const href =
               product.detail_path ||
               "/card-terminal";
@@ -267,7 +276,7 @@ export default async function CardTerminalPage() {
                   <div className="mt-5 flex items-end justify-between gap-4 border-t border-gray-100 pt-5">
                     <div>
                       <p className="text-xs text-gray-400">
-                        판매가
+                        {product.product_code === rental.product_code ? "1대 하루 대여료" : "판매가"}
                       </p>
 
                       <p className="mt-1 text-2xl font-bold text-gray-900">
