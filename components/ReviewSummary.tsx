@@ -1,4 +1,4 @@
-import { smartStoreProduct } from "@/lib/smartstore";
+import { SMARTSTORE_REVIEW_CHECK_DATE, smartStoreProduct, smartStoreReviewLabel } from "@/lib/smartstore";
 import { supabaseServer } from "@/lib/supabaseServer";
 
 type ReviewSummaryProps = {
@@ -88,11 +88,12 @@ export default async function ReviewSummary({
 
             <a
               href={reviewLink}
+              title={exactStoreProduct ? SMARTSTORE_REVIEW_CHECK_DATE + " 기준" : undefined}
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-green-600 transition hover:text-green-700"
             >
-              {exactStoreProduct ? "스마트스토어 리뷰 보기 →" : naverReviewCount ? `네이버 리뷰 ${naverReviewCount}개 →` : "네이버 리뷰 보기 →"}
+              {exactStoreProduct ? smartStoreReviewLabel(productCode) + " →" : naverReviewCount ? `네이버 리뷰 ${naverReviewCount}개 →` : "네이버 리뷰 보기 →"}
             </a>
           </>
         )}

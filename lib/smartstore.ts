@@ -28,3 +28,21 @@ export function smartStoreDestination(code: string): string {
 export function smartStoreButtonText(code: string): string {
   return smartStoreProduct(code) ? "스마트스토어에서 주문하기" : "스마트스토어 상품 둘러보기";
 }
+
+// Public review totals checked for these exact SmartStore listing IDs on 2026-12-24.
+export const SMARTSTORE_REVIEW_CHECK_DATE = "2026-12-24";
+const STORE_REVIEW_COUNTS: Readonly<Record<string, number>> = {
+  "12539725990": 46,
+  "12617688944": 6,
+  "12553296407": 3,
+  "12940013683": 51,
+  "13737030827": 48,
+  "12798775914": 7,
+  "13331682072": 84,
+  "12305235843": 1,
+  "13792407790": 13,
+};
+export function smartStoreReviewLabel(code: string): string {
+  const count = smartStoreProduct(code) ? STORE_REVIEW_COUNTS[PRODUCT_IDS[code]] : undefined;
+  return count === undefined ? "스마트스토어 리뷰 보기" : `스마트스토어 리뷰 ${count.toLocaleString("ko-KR")}개`;
+}

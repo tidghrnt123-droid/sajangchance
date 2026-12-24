@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { SMARTSTORE_REVIEW_CHECK_DATE, smartStoreReviewLabel } from "@/lib/smartstore";
 
 const canonical = "https://www.sajangchance.com/wireless-rental";
 const booking = "https://smartstore.naver.com/ho__/products/13737030827";
@@ -87,9 +88,9 @@ export default function WirelessRentalPage() {
             <div className="mt-6 flex flex-wrap gap-3">
               <a className={primary} href={booking}>스마트스토어에서 주문하기</a>
               <a className={secondary} href="tel:01079083099">대여 문의 010-7908-3099</a>
-              <a className="inline-flex items-center px-2 font-semibold text-green-700 hover:underline" href={booking}>스마트스토어 리뷰 보기</a>
+              <a className="inline-flex items-center px-2 font-semibold text-green-700 hover:underline" href={booking} title={SMARTSTORE_REVIEW_CHECK_DATE + " 기준"}>{smartStoreReviewLabel("wireless-rental")}</a>
             </div>
-            <p className="mt-3 text-sm text-slate-600">재고와 가맹 일정을 확인한 뒤 예약하세요. 금액·옵션은 연결된 주문 화면에서 최종 확인할 수 있습니다.</p>
+            <p className="mt-3 text-sm text-slate-600">재고와 가맹 일정을 확인한 뒤 예약하세요. 금액·옵션과 최신 리뷰는 스마트스토어에서 확인할 수 있습니다.</p>
           </div>
         </div>
       </div>
