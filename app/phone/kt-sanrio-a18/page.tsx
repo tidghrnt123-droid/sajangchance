@@ -1,3 +1,4 @@
+import { smartStoreProduct } from "@/lib/smartstore";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Header from "@/components/Header";
@@ -44,9 +45,10 @@ export default function CharmanderPhonePage() {
             </dl>
             <p className="mt-4 text-sm leading-6 text-gray-600">할부원금 0원은 사장님찬스 KT 신규가입 기준입니다. 월 통신요금은 별도이며, 요금 지원과 결합 할인 적용 여부는 개통 전에 확인해 주세요.</p>
             <div className="mt-7 grid gap-3 sm:grid-cols-2">
-              <form action={"/checkout/" + item.product_code} method="get">
+              <div>
                 <MetaCheckoutButton productId={item.product_code} productName={item.name} value={item.price}>{price} 구매하기</MetaCheckoutButton>
-              </form>
+              </div>
+              <a href={smartStoreProduct(item.product_code)} className="mt-2 inline-flex font-semibold text-green-700 hover:underline">스마트스토어 리뷰 보기</a>
               <a href={contact} className="flex items-center justify-center rounded-2xl bg-yellow-400 px-5 py-4 font-bold text-black">카카오톡 상담</a>
             </div>
           </div>

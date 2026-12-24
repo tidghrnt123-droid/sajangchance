@@ -1,3 +1,4 @@
+import { smartStoreProduct } from "@/lib/smartstore";
 import { supabaseServer } from "@/lib/supabaseServer";
 
 type ReviewImage = {
@@ -51,7 +52,7 @@ function getPageNumbers(
     currentPage - 2
   );
 
-  let end = Math.min(
+  const end = Math.min(
     totalPages,
     start + maxVisible - 1
   );
@@ -74,6 +75,7 @@ export default async function ReviewSection({
   naverReviewUrl,
   reviewPage = 1,
 }: ReviewSectionProps) {
+  const reviewLink = smartStoreProduct(productCode) ?? naverReviewUrl;
   /*
    * 전체 리뷰 개수 조회
    */
@@ -126,9 +128,9 @@ export default async function ReviewSection({
                 </p>
               </div>
 
-              {naverReviewUrl && (
+              {reviewLink && (
                 <a
-                  href={naverReviewUrl}
+                  href={reviewLink}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex w-fit items-center justify-center rounded-xl border border-green-500 bg-white px-5 py-3 text-sm font-bold text-green-600 transition hover:bg-green-50"
@@ -336,9 +338,9 @@ export default async function ReviewSection({
                 상품을 이용한 고객의 후기를 확인해보세요.
               </p>
 
-              {naverReviewUrl && (
+              {reviewLink && (
                 <a
-                  href={naverReviewUrl}
+                  href={reviewLink}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-5 inline-flex items-center justify-center rounded-xl border border-green-500 bg-white px-5 py-3 text-sm font-bold text-green-600 transition hover:bg-green-50"

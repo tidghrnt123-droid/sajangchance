@@ -262,11 +262,7 @@ export default async function A175StudyPage({
             </div>
 
             {/* 구매 영역 */}
-            <form
-              action="/checkout/a175-study"
-              method="get"
-              className="mt-8"
-            >
+            <div className="mt-8">
               <div className="grid gap-3 sm:grid-cols-2">
                 <MetaCheckoutButton
                   productId={
@@ -294,7 +290,7 @@ export default async function A175StudyPage({
                   카카오톡 상담
                 </MetaLeadLink>
               </div>
-            </form>
+            </div>
 
             <p className="mt-4 text-sm leading-6 text-gray-400">
               상품 및 개통 관련 자세한 내용은 상세페이지 또는 상담을

@@ -225,11 +225,7 @@ export default function KidsWatchPhonePage() {
             </div>
 
             {/* 구매 영역 */}
-            <form
-              action="/checkout/kids-watch-phone"
-              method="get"
-              className="mt-8"
-            >
+            <div className="mt-8">
               <div className="grid gap-3 sm:grid-cols-2">
 
                 <MetaCheckoutButton
@@ -253,7 +249,7 @@ export default function KidsWatchPhonePage() {
                   카카오톡 상담
                 </a>
               </div>
-            </form>
+            </div>
 
             <p className="mt-4 text-sm leading-6 text-gray-400">
               가입 조건, 요금제, 위치추적 및 통화 기능에 대한

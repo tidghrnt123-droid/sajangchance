@@ -52,6 +52,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
 
     {
+      url: `${baseUrl}/wireless-rental`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+
+    {
       url: `${baseUrl}/wireless`,
       lastModified: new Date(),
       changeFrequency: "weekly",

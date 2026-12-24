@@ -232,11 +232,7 @@ export default function IkkoPage() {
             </div>
 
             {/* 구매 영역 */}
-            <form
-              action="/checkout/ikko"
-              method="get"
-              className="mt-8"
-            >
+            <div className="mt-8">
               <div className="grid gap-3 sm:grid-cols-2">
 
                 <MetaCheckoutButton
@@ -260,7 +256,7 @@ export default function IkkoPage() {
                   카카오톡 상담
                 </a>
               </div>
-            </form>
+            </div>
 
             <p className="mt-4 text-sm leading-6 text-gray-400">
               SKT 신규가입·번호이동 조건 및 요금제에 대한 자세한

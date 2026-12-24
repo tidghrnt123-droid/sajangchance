@@ -1,5 +1,7 @@
 "use client";
 
+import { smartStoreButtonText, smartStoreDestination } from "@/lib/smartstore";
+
 import Image from "next/image";
 import { Check, Phone, ShoppingCart } from "lucide-react";
 
@@ -44,6 +46,8 @@ export default function ProductHero({
   metaProductName,
   metaValue,
 }: ProductHeroProps) {
+  const productCode = checkoutUrl.split("/").at(-1) ?? "";
+  const orderLink = smartStoreDestination(productCode);
   const hasMetaProduct =
     !!metaProductId &&
     !!metaProductName &&
@@ -59,7 +63,7 @@ export default function ProductHero({
       return;
     }
 
-    window.fbq("track", "InitiateCheckout", {
+    window.fbq("trackCustom", "SmartStoreClick", {
       content_ids: [metaProductId],
       contents: [
         {
@@ -76,7 +80,7 @@ export default function ProductHero({
     });
 
     console.log(
-      "[Meta Pixel] InitiateCheckout sent:",
+      "[Meta Pixel] SmartStoreClick sent:",
       metaProductId
     );
   };
@@ -130,7 +134,7 @@ export default function ProductHero({
             {/* 가격 */}
             <div className="mt-8 border-y border-gray-200 py-7">
               <p className="text-sm font-medium text-gray-500">
-                판매가
+                상품 안내가 · 최종 결제가는 스마트스토어에서 확인
               </p>
 
               {originalPrice && (
@@ -166,12 +170,12 @@ export default function ProductHero({
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               {/* 구매하기 */}
               <a
-                href={checkoutUrl}
+                href={orderLink}
                 onClick={handleCheckoutClick}
                 className="flex items-center justify-center gap-2 rounded-2xl bg-blue-600 px-6 py-4 text-lg font-bold text-white shadow-sm transition hover:bg-blue-700"
               >
                 <ShoppingCart size={21} />
-                {price} 구매하기
+                {smartStoreButtonText(productCode)}
               </a>
 
               {/* 상담 신청 + Meta Lead */}

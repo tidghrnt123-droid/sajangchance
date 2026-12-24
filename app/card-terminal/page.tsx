@@ -167,6 +167,14 @@ export default async function CardTerminalPage() {
           </p>
         </div>
 
+        <a href="/wireless-rental" className="mb-6 flex flex-col gap-2 rounded-3xl border border-blue-200 bg-blue-50 p-5 text-slate-950 transition hover:border-blue-600 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+          <span>
+            <strong className="block text-lg">LC-D300 무선 카드단말기 대여</strong>
+            <span className="mt-1 block text-sm text-slate-700">플리마켓·팝업·박람회 단기 대여 · 1대 하루 10,000원 · 카드가맹 신청 무료</span>
+          </span>
+          <span className="font-bold text-blue-700">대여 안내 보기 →</span>
+        </a>
+
         {error && (
           <div className="mb-6 rounded-2xl border border-red-200 bg-red-50 p-5 text-sm font-semibold text-red-700">
             상품정보를 불러오지 못했습니다.

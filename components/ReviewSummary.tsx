@@ -1,3 +1,4 @@
+import { smartStoreProduct } from "@/lib/smartstore";
 import { supabaseServer } from "@/lib/supabaseServer";
 
 type ReviewSummaryProps = {
@@ -13,6 +14,8 @@ export default async function ReviewSummary({
   naverReviewCount,
   naverReviewUrl,
 }: ReviewSummaryProps) {
+  const exactStoreProduct = smartStoreProduct(productCode);
+  const reviewLink = exactStoreProduct ?? naverReviewUrl;
   const { data, error } = await supabaseServer
     .from("reviews")
     .select("rating")
@@ -25,14 +28,14 @@ export default async function ReviewSummary({
       error
     );
 
-    return null;
+    if (!reviewLink) return null;
   }
 
   const reviews = data ?? [];
 
   if (
     reviews.length === 0 &&
-    !naverReviewCount
+    !reviewLink
   ) {
     return null;
   }
@@ -75,8 +78,7 @@ export default async function ReviewSummary({
       )}
 
       {/* 네이버 리뷰 */}
-      {naverReviewCount !== undefined &&
-        naverReviewUrl && (
+      {reviewLink && (
           <>
             {reviews.length > 0 && (
               <span className="text-gray-300">
@@ -85,12 +87,12 @@ export default async function ReviewSummary({
             )}
 
             <a
-              href={naverReviewUrl}
+              href={reviewLink}
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-green-600 transition hover:text-green-700"
             >
-              네이버 리뷰 {naverReviewCount}개 ›
+              {exactStoreProduct ? "스마트스토어 리뷰 보기 →" : naverReviewCount ? `네이버 리뷰 ${naverReviewCount}개 →` : "네이버 리뷰 보기 →"}
             </a>
           </>
         )}

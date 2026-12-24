@@ -1,5 +1,7 @@
 "use client";
 
+import { smartStoreButtonText, smartStoreDestination } from "@/lib/smartstore";
+
 import {
   MessageCircle,
   PackageSearch,
@@ -21,47 +23,57 @@ const productPages: Record<
   {
     checkoutUrl: string;
     price: string;
+    code: string;
   }
 > = {
   /* 카드단말기 */
   "/front2": {
-    checkoutUrl: "/checkout/front2",
+    checkoutUrl: smartStoreDestination("front2"),
+    code: "front2",
     price: "100원",
   },
 
   "/front2-printer": {
-    checkoutUrl: "/checkout/front2-printer",
+    checkoutUrl: smartStoreDestination("front2-printer"),
+    code: "front2-printer",
     price: "1,000원",
   },
 
   "/front2-terminal2": {
-    checkoutUrl: "/checkout/front2-terminal2",
+    checkoutUrl: smartStoreDestination("front2-terminal2"),
+    code: "front2-terminal2",
     price: "49,000원",
   },
 
+  "/wireless-rental": { checkoutUrl: smartStoreDestination("wireless-rental"), price: "", code: "wireless-rental" },
   "/wireless": {
-    checkoutUrl: "/checkout/wireless",
+    checkoutUrl: smartStoreDestination("wireless"),
+    code: "wireless",
     price: "100원",
   },
 
   /* 휴대폰 */
   "/phone/a175": {
-    checkoutUrl: "/checkout/a175",
+    checkoutUrl: smartStoreDestination("a175"),
+    code: "a175",
     price: "100원",
   },
 
   "/phone/a175-study": {
-    checkoutUrl: "/checkout/a175-study",
+    checkoutUrl: smartStoreDestination("a175-study"),
+    code: "a175-study",
     price: "100원",
   },
 
   "/phone/m140": {
-    checkoutUrl: "/checkout/m140",
+    checkoutUrl: smartStoreDestination("m140"),
+    code: "m140",
     price: "100원",
   },
 
   "/phone/aroot-a1": {
-    checkoutUrl: "/checkout/aroot-a1",
+    checkoutUrl: smartStoreDestination("aroot-a1"),
+    code: "aroot-a1",
     price: "100원",
   },
 };
@@ -138,7 +150,7 @@ export default function FloatingButtons() {
             className="flex min-w-[190px] items-center justify-center gap-2 rounded-2xl bg-blue-600 px-5 py-5 font-bold text-white shadow-lg transition hover:-translate-y-1 hover:bg-blue-700 hover:shadow-xl"
           >
             <ShoppingCart size={21} />
-            {currentProduct.price} 구매하기
+            {smartStoreButtonText(currentProduct.code)}
           </a>
         )}
 
@@ -199,7 +211,7 @@ export default function FloatingButtons() {
                 className="flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-3 py-3.5 text-sm font-bold text-white"
               >
                 <ShoppingCart size={18} />
-                구매하기
+                스마트스토어 주문
               </a>
 
               {/* 2. 전화하기 */}
