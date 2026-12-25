@@ -1,4 +1,4 @@
-import { SMARTSTORE_REVIEW_CHECK_DATE, smartStoreProduct, smartStoreReviewLabel } from "@/lib/smartstore";
+import { SMARTSTORE_REVIEW_CHECK_DATE, smartStoreProduct, smartStoreReviewLabel, smartStoreReviewRating } from "@/lib/smartstore";
 import { supabaseServer } from "@/lib/supabaseServer";
 
 type ReviewSummaryProps = {
@@ -15,6 +15,7 @@ export default async function ReviewSummary({
   naverReviewUrl,
 }: ReviewSummaryProps) {
   const exactStoreProduct = smartStoreProduct(productCode);
+  const rated = smartStoreReviewRating(productCode);
   const reviewLink = exactStoreProduct ?? naverReviewUrl;
   const { data, error } = await supabaseServer
     .from("reviews")
@@ -52,7 +53,7 @@ export default async function ReviewSummary({
   return (
     <div className="mt-5 flex w-fit flex-wrap items-center gap-2 text-sm">
       {/* 자사몰 평점 / 리뷰 */}
-      {reviews.length > 0 && (
+      {!rated && reviews.length > 0 && (
         <>
           <a
             href={href}
@@ -80,7 +81,7 @@ export default async function ReviewSummary({
       {/* 네이버 리뷰 */}
       {reviewLink && (
           <>
-            {reviews.length > 0 && (
+            {!rated && reviews.length > 0 && (
               <span className="text-gray-300">
                 |
               </span>
@@ -88,7 +89,7 @@ export default async function ReviewSummary({
 
             <a
               href={reviewLink}
-              title={exactStoreProduct ? SMARTSTORE_REVIEW_CHECK_DATE + " 기준" : undefined}
+              title={exactStoreProduct ? (rated?.checkedOn ?? SMARTSTORE_REVIEW_CHECK_DATE) + " 기준" : undefined}
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-green-600 transition hover:text-green-700"

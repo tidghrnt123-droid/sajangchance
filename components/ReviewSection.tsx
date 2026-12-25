@@ -1,4 +1,4 @@
-import { smartStoreProduct } from "@/lib/smartstore";
+import { smartStoreProduct, smartStoreReviewLabel, smartStoreReviewRating } from "@/lib/smartstore";
 import { supabaseServer } from "@/lib/supabaseServer";
 
 type ReviewImage = {
@@ -75,6 +75,7 @@ export default async function ReviewSection({
   naverReviewUrl,
   reviewPage = 1,
 }: ReviewSectionProps) {
+  const rated = smartStoreReviewRating(productCode);
   const reviewLink = smartStoreProduct(productCode) ?? naverReviewUrl;
   /*
    * 전체 리뷰 개수 조회
@@ -133,9 +134,10 @@ export default async function ReviewSection({
                   href={reviewLink}
                   target="_blank"
                   rel="noopener noreferrer"
+                  title={rated ? rated.checkedOn + " 기준" : undefined}
                   className="inline-flex w-fit items-center justify-center rounded-xl border border-green-500 bg-white px-5 py-3 text-sm font-bold text-green-600 transition hover:bg-green-50"
                 >
-                  네이버 리뷰 보기 ↗
+                  {rated ? smartStoreReviewLabel(productCode) + " ↗" : "네이버 리뷰 보기 ↗"}
                 </a>
               )}
             </div>
@@ -335,7 +337,7 @@ export default async function ReviewSection({
               </h2>
 
               <p className="mt-2 text-sm text-gray-500">
-                상품을 이용한 고객의 후기를 확인해보세요.
+                {rated ? "아래는 자사몰에 표시된 후기 일부입니다. 전체 후기는 스마트스토어에서 확인할 수 있어요." : "상품을 이용한 고객의 후기를 확인해보세요."}
               </p>
 
               {reviewLink && (
@@ -343,9 +345,10 @@ export default async function ReviewSection({
                   href={reviewLink}
                   target="_blank"
                   rel="noopener noreferrer"
+                  title={rated ? rated.checkedOn + " 기준" : undefined}
                   className="mt-5 inline-flex items-center justify-center rounded-xl border border-green-500 bg-white px-5 py-3 text-sm font-bold text-green-600 transition hover:bg-green-50"
                 >
-                  네이버 리뷰 보기 ↗
+                  {rated ? smartStoreReviewLabel(productCode) + " ↗" : "네이버 리뷰 보기 ↗"}
                 </a>
               )}
             </div>
@@ -361,7 +364,7 @@ export default async function ReviewSection({
               </p>
 
               <p className="mt-1 text-sm font-medium text-gray-500">
-                리뷰 {reviewCount}개
+                {rated ? "미리보기 " : "리뷰 "}{reviewCount}개
               </p>
             </div>
           </div>

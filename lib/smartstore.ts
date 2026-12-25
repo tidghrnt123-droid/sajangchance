@@ -44,9 +44,21 @@ const STORE_REVIEW_COUNTS: Readonly<Record<string, number>> = {
   "12798775914": 7,
   "13331682072": 84,
   "12305235843": 1,
-  "13792407790": 13,
 };
+const STORE_REVIEW_RATINGS: Readonly<Record<string, { rating: number; count: number; checkedOn: string }>> = {
+  "13792407790": { rating: 5.0, count: 14, checkedOn: "2026-12-25" },
+};
+
+export function smartStoreReviewRating(code: string) {
+  return smartStoreProduct(code) ? STORE_REVIEW_RATINGS[PRODUCT_IDS[code]] : undefined;
+}
+
 export function smartStoreReviewLabel(code: string): string {
+  const rated = smartStoreReviewRating(code);
+  if (rated) {
+    return `스마트스토어 ★ ${rated.rating.toFixed(1)} · 리뷰 ${rated.count.toLocaleString("ko-KR")}개`;
+  }
+
   const count = smartStoreProduct(code) ? STORE_REVIEW_COUNTS[PRODUCT_IDS[code]] : undefined;
   return count === undefined ? "스마트스토어 리뷰 보기" : `스마트스토어 리뷰 ${count.toLocaleString("ko-KR")}개`;
 }
