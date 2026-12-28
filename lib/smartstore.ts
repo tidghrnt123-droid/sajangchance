@@ -13,6 +13,7 @@ const PRODUCT_IDS: Record<string, string> = {
   "aroot-a1": "13718447823",
   "kids-watch-phone": "13792407790",
   "kt-sanrio-a18": "13971127598",
+  "lgu-moono3": "12978616625",
   "skt-zem-charmander": "13969218488",
 };
 

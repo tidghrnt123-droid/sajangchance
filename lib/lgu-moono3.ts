@@ -1,0 +1,15 @@
+export const lguMoono3 = {
+  product_code: "lgu-moono3",
+  product_type: "PHONE",
+  category: "PHONE",
+  name: "LG U+ 키즈폰 무너폰3 갤럭시 A17 128GB",
+  short_description: "LG U+ 신규가입 전용. 갤럭시 A17 LTE 기반 무너 에디션3, 무너 굿즈와 키위가드 자녀 보호 기능을 확인하세요.",
+  price: 1000,
+  thumbnail_url: "/images/lgu-moono3/main.webp",
+  detail_path: "/phone/lgu-moono3",
+  badge: "LG U+ 키즈폰",
+  naver_review_count: 0,
+  naver_review_url: null,
+  is_visible: true,
+  sort_order: 995,
+} as const;

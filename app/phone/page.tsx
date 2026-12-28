@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { charmPhone } from "@/lib/charm-phone";
 import { ktSanrio } from "@/lib/kt-sanrio";
+import { lguMoono3 } from "@/lib/lgu-moono3";
 import Image from "next/image";
 import { Check, Phone } from "lucide-react";
 
@@ -78,6 +79,7 @@ export default async function PhonePage() {
     VS Code에서 직접 관리하는 상품
   */
   const localPhones: PhoneProduct[] = [
+    lguMoono3,
     ktSanrio,
     charmPhone,
     {
@@ -389,7 +391,7 @@ export default async function PhonePage() {
                   <div className="mt-4 border-t border-gray-100 pt-4">
 
                     <p className="text-xs font-medium text-gray-400">
-                      판매가
+                      {phone.product_code === lguMoono3.product_code ? "스마트스토어 결제 표시가" : "판매가"}
                     </p>
 
                     <div className="mt-1 flex items-end justify-between gap-3">
