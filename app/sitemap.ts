@@ -4,6 +4,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.sajangchance.com";
 
   return [
+    { url: `${baseUrl}/corporate-phone`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/phone/lgu-moono3`, changeFrequency: "weekly", priority: 0.8 },
     {
       url: `${baseUrl}/phone/kt-sanrio-a18`,
