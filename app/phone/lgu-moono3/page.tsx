@@ -48,6 +48,7 @@ function Moono3PurchaseBenefits() {
               <div className="border-t border-[#ead9e1] pt-[5%]">
                 <p className="break-keep text-[clamp(1rem,3.6vw,2.05rem)] font-black leading-tight text-[#c60079]">12개월<br />통신비 지원</p>
                 <p className="mt-[3%] break-keep text-[clamp(0.7rem,2.4vw,1.23rem)] font-bold leading-snug">참 쉬운 가족 결합<br />적용 시</p>
+                <p className="mt-[2%] break-keep text-[clamp(0.68rem,2.2vw,1.1rem)] font-bold text-[#57505b]">미결합 시 10개월 지원</p>
               </div>
               <div className="space-y-[4%] border-t border-[#ead9e1] pt-[5%]">
                 <div className="rounded-lg bg-[#fff5f8] px-2 py-[4%]">
@@ -69,7 +70,7 @@ function Moono3PurchaseBenefits() {
             <div className="space-y-[5%] px-[7%] py-[7%] text-center">
               <div className="rounded-xl bg-[#f3eefc] px-2 py-[5%]">
                 <p className="break-keep text-[clamp(0.8rem,2.8vw,1.5rem)] font-bold text-[#51388a]">6개월 요금 지원</p>
-                <p className="text-[clamp(2.1rem,7vw,4rem)] font-black leading-tight text-[#c60079]">0원!</p>
+                <p className="text-[clamp(2.1rem,7vw,4rem)] font-black leading-tight text-[#c60079]">0원</p>
                 <p className="mt-1 text-[clamp(0.65rem,2.2vw,1.1rem)] font-semibold text-[#57505b]">LG U+ 6개월 사용</p>
               </div>
               <div className="border-t border-[#e4dbed] pt-[5%]">
@@ -77,13 +78,12 @@ function Moono3PurchaseBenefits() {
                 <p className="mt-1 break-keep text-[clamp(0.9rem,3vw,1.6rem)] font-black leading-tight">SK텔레콤으로<br />통신사만 이동</p>
                 <div className="mt-[4%] rounded-lg bg-[#fff1f7] px-1 py-[4%]">
                   <p className="text-[clamp(0.67rem,2.2vw,1.05rem)] font-bold text-[#c60079]">사장님찬스가</p>
-                  <p className="break-keep text-[clamp(0.85rem,2.9vw,1.65rem)] font-black leading-tight text-[#c60079]">위약금 전액 지원!</p>
+                  <p className="break-keep text-[clamp(0.85rem,2.9vw,1.65rem)] font-black leading-tight text-[#c60079]">위약금 전액 지원</p>
                 </div>
               </div>
               <div className="border-t border-[#e4dbed] pt-[5%]">
-                <p className="break-keep text-[clamp(0.68rem,2.25vw,1.15rem)] font-bold text-[#51388a]">SK텔레콤 이동 후<br />결합 할인 적용 시</p>
-                <p className="mt-[2%] text-[clamp(0.75rem,2.3vw,1.15rem)] font-bold">월</p>
-                <p className="text-[clamp(1.2rem,4vw,2.3rem)] font-black leading-[1.12] tracking-tight text-[#c60079]">8,850원~<br />11,850원</p>
+                <p className="break-keep text-[clamp(0.68rem,2.25vw,1.15rem)] font-bold text-[#51388a]">SK텔레콤 이동 후 결합 할인 <span className="whitespace-nowrap">적용 시 월</span></p>
+                <p className="mt-[3%] whitespace-nowrap text-[clamp(0.82rem,3.25vw,1.92rem)] font-black leading-tight tracking-tight text-[#c60079]">8,850원~11,850원</p>
                 <p className="mt-[3%] break-keep text-[clamp(0.6rem,1.9vw,0.95rem)] leading-snug text-[#57505b]">결합조건에 따라 월요금이 달라집니다.</p>
               </div>
             </div>
@@ -94,6 +94,7 @@ function Moono3PurchaseBenefits() {
       </section>
       <div className="relative aspect-[1000/575] overflow-hidden">
         <Image src={asset} width={1000} height={2545} alt="무너 액세서리, 18인치 캐리어, 키위가드, AI 교육 콘텐츠 안내" unoptimized sizes={sizes} className="absolute inset-x-0 bottom-0 block h-auto w-full" />
+        <p className="absolute left-[52.8%] top-[35.2%] w-[40%] whitespace-nowrap text-[clamp(0.52rem,1.9vw,1.12rem)] font-bold leading-none text-[#c60079]">재고소진 시 종료됩니다:)</p>
       </div>
     </>
   );
@@ -118,7 +119,7 @@ export default function Moono3Page() {
               <div className="flex justify-between gap-3"><dt>단말 구매가</dt><dd className="font-bold text-pink-700">0원</dd></div>
               <div className="flex justify-between gap-3"><dt>혜택 1 월 통신요금</dt><dd className="font-bold">22,000원부터</dd></div>
             </dl>
-            <p className="mt-4 text-sm leading-6 text-gray-700">단말 구매가 0원은 LG U+ 신규가입 및 지원금 적용 기준입니다. 가입혜택 1은 참 쉬운 가족 결합 적용 시 12개월 통신비를 지원하며, 가입혜택 2는 LG U+ 6개월 요금 지원 후 SK텔레콤 이동 시 위약금 전액 지원을 제공합니다. 아래에서 두 혜택을 비교해 주세요. 지원 금액과 적용 조건은 개통 전에 확인해 주세요.</p>
+            <p className="mt-4 text-sm leading-6 text-gray-700">단말 구매가 0원은 LG U+ 신규가입 및 지원금 적용 기준입니다. 가입혜택 1은 참 쉬운 가족 결합 적용 시 12개월(미결합 시 10개월) 통신비를 지원하며, 가입혜택 2는 LG U+ 6개월 요금 지원 후 SK텔레콤 이동 시 위약금 전액 지원을 제공합니다. 아래에서 두 혜택을 비교해 주세요. 지원 금액과 적용 조건은 개통 전에 확인해 주세요.</p>
             <p className="mt-2 text-sm leading-6 text-gray-600">스마트스토어 상품에 표시된 결제금액 1,000원은 통신사 단말 구매가와 별도입니다.</p>
             <a href={smartStore} className="mt-6 flex min-h-12 items-center justify-center rounded-2xl bg-green-700 px-5 py-4 font-bold text-white hover:bg-green-800">스마트스토어에서 주문하기</a>
           </div>
@@ -127,7 +128,12 @@ export default function Moono3Page() {
       <section aria-label="무너폰3 상품 상세 안내" className="mx-auto max-w-4xl border-t">
         <Moono3PurchaseBenefits />
         {details.map(({ file, height, alt }) => (
-          <Image key={file} src={`/images/lgu-moono3/${file}`} width={1000} height={height} alt={alt} unoptimized sizes="(max-width: 896px) 100vw, 896px" className="block h-auto w-full" />
+          <div key={file}>
+            <Image src={`/images/lgu-moono3/${file}`} width={1000} height={height} alt={alt} unoptimized sizes="(max-width: 896px) 100vw, 896px" className="block h-auto w-full" />
+            {file === "package.webp" && (
+              <p className="bg-[#ffe941] px-[4%] py-[3%] text-center text-[clamp(0.9rem,3vw,1.6rem)] font-bold text-[#c60079]">18인치 캐리어는 재고소진 시 종료됩니다:)</p>
+            )}
+          </div>
         ))}
       </section>
       <Footer />
