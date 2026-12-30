@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 import Header from "@/components/Header";
+import BuyerGuide from "@/components/BuyerGuide";
 import Footer from "@/components/Footer";
 import ProductHero from "@/components/ProductHero";
 import ContactBanner from "@/components/ContactBanner";
@@ -13,15 +14,15 @@ import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
-const title = "토스 프론트2 카드단말기 | 사장님찬스";
+const title = "토스 프론트2 카드단말기·토스단말기 설치 | 사장님찬스";
 const description =
-  "토스 프론트2 카드단말기 가격, 특징, POS 연동 및 월 사용료 정보를 확인하세요.";
+  "토스단말기 프론트2 설치 및 신청 안내. 토스포스 연동, 영수증 프린터·터미널 조합과 무료 제공 조건을 확인하세요.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: {
-    canonical: "https://sajangchance.com/front2",
+    canonical: "https://www.sajangchance.com/front2",
   },
   ...productShareMetadata(title, description, "/front2"),
 };
@@ -223,6 +224,8 @@ export default async function Front2Page({
           />
         </div>
       </section>
+
+      <BuyerGuide title="토스단말기 프론트2 구매·설치 전 확인하세요" items={[["토스단말기는 어떤 매장에 맞나요?","포스에서 주문 금액을 보내고 손님이 카드·간편결제를 하는 카페, 식당, 소매점에 적합한 매장 결제기입니다. 손님용 프론트2와 토스포스 운영 기기, 영수증 프린터의 역할은 다릅니다."],["프린터와 터미널이 꼭 필요한가요?","종이 영수증이 필요하면 프린터 구성을, 직원이 직접 결제를 조작하거나 별도 기기가 필요하면 터미널2 구성을 비교하세요. 기존 포스와의 연결 가능 여부는 모델과 운영 환경에 따라 달라집니다."],["무료 단말기 신청과 설치는 어떻게 진행되나요?","사장님찬스에서 매장 업종과 기존 포스 환경을 확인하고 제공 조건, 카드가맹, 배송 및 설치 방법을 안내드립니다. 기기 무료 제공은 적용되는 프로모션 조건을 주문 전에 확인하세요."]]} links={[["/front2-printer","프론트2 + 영수증 프린터"],["/front2-terminal2","프론트2 + 터미널2"],["tel:01079083099","토스단말기 상담 010-7908-3099"]]} />
 
       <ContactBanner />
 

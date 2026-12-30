@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://sajangchance.com/phone/kids-watch-phone",
+      "https://www.sajangchance.com/phone/kids-watch-phone",
   },
 
   openGraph: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
       "스마트폰은 아직 이르다고 생각하시는 부모님을 위한 우들 워치 키즈폰. 위치추적과 통화가 가능합니다.",
 
     url:
-      "https://sajangchance.com/phone/kids-watch-phone",
+      "https://www.sajangchance.com/phone/kids-watch-phone",
 
     siteName: "사장님찬스",
 

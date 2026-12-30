@@ -24,6 +24,7 @@ import {
 } from "lucide-react";
 
 import Header from "@/components/Header";
+import BuyerGuide from "@/components/BuyerGuide";
 
 const KAKAO_CHAT_URL =
   "https://pf.kakao.com/_xcxhFen/chat";
@@ -270,6 +271,8 @@ export default function CorporatePhonePage() {
           
         </div>
       </section>
+
+      <BuyerGuide title="SKT 법인폰 개통 전 자주 묻는 질문" items={[["직원 한 명도 법인폰을 개통할 수 있나요?","사장님찬스에서는 한 대부터 여러 회선까지 SKT 법인 명의 업무폰 개통 상담을 지원합니다. 갤럭시 A175 등 업무용 모델과 사용량에 맞는 요금제를 비교할 수 있습니다."],["법인폰 요금제는 모두 같아야 하나요?","통화 중심 직원과 데이터를 많이 쓰는 직원은 필요한 용량이 다릅니다. T플랜 세이브 등 이용 가능한 요금제와 지원금 또는 선택약정 적용 여부를 회선별 가입 조건에 맞춰 안내드립니다."],["직원이 신청하거나 기존 번호를 유지할 수 있나요?","법인 대표자·대리인에 따라 필요한 서류와 승인 절차가 다릅니다. 기존 회선 명의 및 통신사, 필요한 회선 수를 알려주시면 번호이동과 신규가입 중 가능한 절차를 확인합니다."]]} links={[["tel:01081413099","SKT 법인폰 상담 010-8141-3099"]]} />
 
       {/* WHY 법인폰 */}
       <section className="bg-white py-20 md:py-28">

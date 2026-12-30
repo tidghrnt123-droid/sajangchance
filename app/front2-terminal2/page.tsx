@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: {
-    canonical: "https://sajangchance.com/front2-terminal2",
+    canonical: "https://www.sajangchance.com/front2-terminal2",
   },
   ...productShareMetadata(title, description, "/front2-terminal2"),
 };

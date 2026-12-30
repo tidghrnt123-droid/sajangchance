@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Header from "@/components/Header";
+import SearchCategoryLinks from "@/components/SearchCategoryLinks";
 import {
   Check,
   ChevronRight,
@@ -306,6 +307,8 @@ export default function AllInOneLandingPage() {
 
 
 </section>
+
+      <SearchCategoryLinks />
 
       {/* =====================================================
           서비스 소개

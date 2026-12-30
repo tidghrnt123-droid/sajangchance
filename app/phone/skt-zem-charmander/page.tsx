@@ -11,7 +11,7 @@ import zero from "@/public/images/skt-zem-charmander/detail-01.png";
 import kakao from "@/public/images/skt-zem-charmander/detail-02.png";
 import info from "@/public/images/skt-zem-charmander/detail-03-final.png";
 
-const canonical = "https://sajangchance.com" + item.detail_path;
+const canonical = "https://www.sajangchance.com" + item.detail_path;
 const contact = "https://pf.kakao.com/_xcxhFen/chat";
 const photos = [
   { src: item.thumbnail_url, alt: "파이리 에디션 휴대폰 전면과 뒷면" },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title: item.name + " | 사장님찬스",
   description: item.short_description,
   alternates: { canonical },
-  openGraph: { title: item.name, description: item.short_description, url: canonical, images: [item.thumbnail_url.replace(/^\//, "https://sajangchance.com/")] },
+  openGraph: { title: item.name, description: item.short_description, url: canonical, images: [item.thumbnail_url.replace(/^\//, "https://www.sajangchance.com/")] },
 };
 
 export default function CharmanderPhonePage() {

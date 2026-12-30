@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 import Header from "@/components/Header";
+import BuyerGuide from "@/components/BuyerGuide";
 import Footer from "@/components/Footer";
 import ReviewSection from "@/components/ReviewSection";
 import ReviewSummary from "@/components/ReviewSummary";
@@ -13,15 +14,15 @@ import { supabaseAdmin } from "@/lib/supabaseAdmin";
 
 export const dynamic = "force-dynamic";
 
-const title = "갤럭시 A175 공부폰 | 사장님찬스";
+const title = "초등학생·중학생 공부폰 갤럭시 A175 | 사장님찬스";
 const description =
-  "갤럭시 A175 기반 공부폰. 학습에 필요한 기능을 중심으로 안전하고 편리하게 사용할 수 있는 학생용 스마트폰입니다.";
+  "갤럭시 A175 공부폰 추천 및 구매 안내. 초등학생·중학생 학생용 휴대폰, 앱·데이터 사용 관리와 개통 조건을 확인하세요.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: {
-    canonical: "https://sajangchance.com/phone/a175-study",
+    canonical: "https://www.sajangchance.com/phone/a175-study",
   },
   ...productShareMetadata(title, description, "/phone/a175-study"),
 };
@@ -304,6 +305,8 @@ export default async function A175StudyPage({
           </div>
         </div>
       </section>
+
+      <BuyerGuide title="초등학생·중학생 공부폰 선택 가이드" items={[["공부폰과 키즈폰은 어떻게 다르나요?","공부폰은 학습·연락 중심으로 스마트폰 사용 습관을 관리하려는 학생에게 적합합니다. 초등학생 첫 폰으로 위치 확인, 통화 등 자녀 케어를 우선한다면 키즈폰도 비교하세요."],["게임이나 영상 앱을 제한할 수 있나요?","이 상품은 갤럭시 A175 기반으로 보호자가 앱 및 데이터 사용을 관리하는 공부폰입니다. 설치된 관리 서비스와 설정에 따라 허용 앱 및 기능이 달라질 수 있으므로 자녀에게 필요한 학습 앱, 통화와 문자 사용 여부를 먼저 확인하세요."],["구매 전 어떤 조건을 확인해야 하나요?","학생 나이, 현재 사용 통신사, 새 번호 또는 기존 번호 유지 여부, 필요한 앱을 알려주시면 개통 조건과 월 통신비를 확인해 드립니다. 온라인 상품 안내가와 통신사 단말기 지원·요금 조건은 별도로 확인하세요."]]} links={[["/kids-phone","초등학생 키즈폰 비교"],["tel:01081413099","공부폰 상담 010-8141-3099"]]} />
 
       {/* 사전승낙서 + 상세페이지 */}
       <section className="bg-white">

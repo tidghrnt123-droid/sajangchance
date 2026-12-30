@@ -13,13 +13,13 @@ import { supabaseAdmin } from "@/lib/supabaseAdmin";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "휴대폰 | 사장님찬스",
+  title: "공부폰·키즈폰·효도폰 휴대폰 비교 | 사장님찬스",
 
   description:
     "공부폰, 키즈폰, 효도폰, 법인폰 등 다양한 용도의 휴대폰 상품을 사장님찬스에서 확인하세요.",
 
   alternates: {
-    canonical: "https://sajangchance.com/phone",
+    canonical: "https://www.sajangchance.com/phone",
   },
 };
 
@@ -198,7 +198,7 @@ export default async function PhonePage() {
             </p>
 
             <h1 className="mt-3 text-3xl font-bold tracking-tight text-gray-900 md:text-5xl">
-              용도에 맞는 휴대폰을
+              공부폰·키즈폰 등 휴대폰을
               <br className="hidden md:block" />
               간편하게 비교하세요
             </h1>
@@ -208,6 +208,7 @@ export default async function PhonePage() {
               세컨폰까지 필요한 휴대폰을 확인하고 구매 또는
               상담을 진행할 수 있습니다.
             </p>
+            <div className="mt-5 flex flex-wrap gap-3"><a className="font-bold text-blue-700 underline" href="/phone/a175-study">공부폰 구매 안내</a><a className="font-bold text-blue-700 underline" href="/kids-phone">통신사별 키즈폰 비교</a><a className="font-bold text-blue-700 underline" href="/corporate-phone">SKT 법인폰 개통</a></div>
           </div>
 
           <div className="rounded-3xl border-2 border-blue-600 bg-white p-7 shadow-sm md:p-8">

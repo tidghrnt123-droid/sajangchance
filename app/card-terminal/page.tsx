@@ -10,11 +10,11 @@ import { supabaseAdmin } from "@/lib/supabaseAdmin";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "카드단말기 비교 | 사장님찬스",
+  title: "토스단말기·무선 카드단말기 구매·대여 비교 | 사장님찬스",
   description:
     "토스 프론트2, 영수증 프린터, 토스 터미널2, 무선 카드단말기를 한눈에 비교하세요.",
   alternates: {
-    canonical: "https://sajangchance.com/card-terminal",
+    canonical: "https://www.sajangchance.com/card-terminal",
   },
 };
 
@@ -102,7 +102,7 @@ export default async function CardTerminalPage() {
             </p>
 
             <h1 className="text-3xl font-bold leading-tight text-gray-900 md:text-5xl">
-              매장에 맞는 카드단말기
+              토스단말기·무선 카드단말기
               <br />
               한 번에 비교하세요.
             </h1>
