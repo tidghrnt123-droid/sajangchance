@@ -62,12 +62,12 @@ function Moono3PurchaseBenefits() {
               </div>
             </div>
           </article>
-          <article className="min-w-0 overflow-hidden rounded-[clamp(0.7rem,3vw,1.6rem)] bg-white shadow-sm ring-2 ring-inset ring-[#c60079]">
+          <article className="flex min-w-0 flex-col overflow-hidden rounded-[clamp(0.7rem,3vw,1.6rem)] bg-white shadow-sm ring-2 ring-inset ring-[#c60079]">
             <div className="bg-[#51388a] px-[6%] py-[5%] text-center text-white">
               <h3 className="text-[clamp(1rem,4vw,2.15rem)] font-black leading-tight">가입혜택 2</h3>
               <p className="mt-1 text-[clamp(0.65rem,2.1vw,1.05rem)] font-semibold">6개월 후 SK텔레콤 이동</p>
             </div>
-            <div className="space-y-[5%] px-[7%] py-[7%] text-center">
+            <div className="flex flex-1 flex-col gap-3 px-[7%] py-[7%] text-center sm:gap-5">
               <div className="rounded-xl bg-[#f3eefc] px-2 py-[5%]">
                 <p className="break-keep text-[clamp(0.8rem,2.8vw,1.5rem)] font-bold text-[#51388a]">6개월 요금 지원</p>
                 <p className="text-[clamp(2.1rem,7vw,4rem)] font-black leading-tight text-[#c60079]">0원</p>
@@ -81,10 +81,10 @@ function Moono3PurchaseBenefits() {
                   <p className="break-keep text-[clamp(0.85rem,2.9vw,1.65rem)] font-black leading-tight text-[#c60079]">위약금 전액 지원</p>
                 </div>
               </div>
-              <div className="border-t border-[#e4dbed] pt-[5%]">
+              <div className="flex flex-1 flex-col justify-center rounded-xl bg-[#f3eefc] px-[3%] py-[7%] sm:py-[10%]">
                 <p className="break-keep text-[clamp(0.68rem,2.25vw,1.15rem)] font-bold text-[#51388a]">SK텔레콤 이동 후 결합 할인 <span className="whitespace-nowrap">적용 시 월</span></p>
-                <p className="mt-[3%] whitespace-nowrap text-[clamp(0.82rem,3.25vw,1.92rem)] font-black leading-tight tracking-tight text-[#c60079]">8,850원~11,850원</p>
-                <p className="mt-[3%] break-keep text-[clamp(0.6rem,1.9vw,0.95rem)] leading-snug text-[#57505b]">결합조건에 따라 월요금이 달라집니다.</p>
+                <p className="mt-[5%] whitespace-nowrap text-[clamp(0.8rem,3.4vw,2.05rem)] font-black leading-tight tracking-tight text-[#c60079]">8,850원~11,850원</p>
+                <p className="mt-[4%] break-keep text-[clamp(0.6rem,1.9vw,0.95rem)] leading-snug text-[#57505b]">결합조건에 따라 월요금이 달라집니다.</p>
               </div>
             </div>
           </article>
